@@ -46,7 +46,7 @@ public interface IGameModeApi
 </details>
 
 <details>
-<summary>RTVApi</summary>
+<summary><b>RTVApi</summary>
 
 ```csharp
 // Included libraries
@@ -105,7 +105,7 @@ public interface IRTVApi
 </details>
 
 <details>
-<summary>TimeLimitApi</summary>
+<summary><b>TimeLimitApi</summary>
 
 ```csharp
 // Declare namespace
@@ -151,7 +151,7 @@ public interface ITimeLimitApi
 # Example Usage
 
 <details>
-<summary>Plugin.csproj</summary>
+<summary><b>Plugin.csproj</summary>
 
 ```csproj
 <ItemGroup>
@@ -163,7 +163,7 @@ public interface ITimeLimitApi
 </details>
 
 <details>
-<summary>Plugin.cs</summary>
+<summary><b>Plugin.cs</summary>
 
 ```csharp
 // Included libraries
