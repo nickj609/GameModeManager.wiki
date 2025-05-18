@@ -1,5 +1,6 @@
 > [!NOTE]
-> Some commands listed below might be disabled according to your `GameModeManager.json` settings
+> Some commands listed below might be disabled according to your `GameModeManager.json` settings. 
+> For more information, see [Configuration](https://github.com/nickj609/GameModeManager/wiki/Configuration).
 
 # Server Commands
 The commands below can be run by the server, such as within your mode configuration files. 
