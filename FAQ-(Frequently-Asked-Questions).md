@@ -1,7 +1,3 @@
-> Can't find an answer to your question? <br>
-> [Create a New Issue](https://github.com/nickj609/GameModeManager/issues/new/choose)
-<br>
-
 <details>
 <summary>How do I add custom settings?</summary>
 <br>
@@ -295,3 +291,7 @@ Yes! You can use friendly names for maps by using the following syntax:
 ```
 
 </details>
+
+<br>
+> Can't find an answer to your question? <br>
+> [Create a New Issue](https://github.com/nickj609/GameModeManager/issues/new/choose)
