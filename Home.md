@@ -1,1 +1,19 @@
-Welcome to the GameModeManager wiki!
+> [!IMPORTANT]
+> If this is your first time setting up a modded server, I highly suggest checking out the [CS2-Modded-Server Repo by Kus](https://github.com/kus/cs2-modded-server). It's a great resource for understanding how to set up custom game modes, which aren't included with this plugin. Additionally, it includes a preconfigured version of this plugin for beginners.
+
+# Getting Started
+To get started, make sure all of the following prerequsuites are met:
+
+- All of your mode config files are located in `/csgo/cfg/`.
+- Your `gamemodes_server.txt` or custom map group file is in [VDF Format](https://developer.valvesoftware.com/wiki/VDF) and contains a list of map groups.
+
+## Installation
+1. Install Metamod:Source and Counter Strike Sharp.
+2. Copy `addons` and `cfg` folders to `/csgo/`.
+4. Update each game mode configuration file (i.e. comp.cfg) to include `css_gamemode <mode>`.
+6. After the first run, update the configuration file `GameModeManager.json`.
+
+For more information regarding the configuration of this plugin, see [Configuration](https://github.com/nickj609/GameModeManager/wiki/Configuration) and [Languages](https://github.com/nickj609/GameModeManager/wiki/Languages).
+
+# Need Help?
+If you have a question, check out our [FAQ](https://github.com/nickj609/GameModeManager/wiki/FAQ-(Frequently-Asked-Questions)) and if you still need help, [create a new issue](https://github.com/nickj609/GameModeManager/issues/new/choose). 
