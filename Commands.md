@@ -1,3 +1,6 @@
+> [!NOTE]
+> Some commands listed below might be disabled according to your `GameModeManager.json` settings
+
 # Server Commands
 The commands below can be run by the server, such as within your mode configuration files. 
 
@@ -7,7 +10,7 @@ The commands below can be run by the server, such as within your mode configurat
 | `css_warmupmode <mode>`     | Schedules and sets the game mode to be used during the warmup period.                                     |
 | `css_endwarmup`             | Ends the custom warmup mode, transitioning to the scheduled or default game mode.                         |
 | `css_startwarmup <mode>`    | Immediately starts a custom warmup mode with the specified mode.                                           |
-| `css_timelimit <true\|false> optional: <seconds>` | Enables or disables a time limit for the map. Optionally, you can specify the time limit in seconds. |
+| `css_timelimit <true\|false> <seconds>` | Enables or disables a time limit for the map. Optionally, you can specify the time limit in seconds. |
 | `css_rtv_extend <true\|false>` | Enables or disables extending the current map.                                                            |
 | `css_rtv_enabled <true\|false>` | Enables or disables the Rock the Vote (RTV) system.                                                       |
 | `css_rtv_duration <seconds>` | Sets the duration of an RTV vote in seconds.                                                               |
@@ -26,7 +29,8 @@ The below admin commands can be used by an admin with _@css/changemap_ permissio
 | `!modes`                                    | Displays an admin menu for changing the game mode.                                                                     |
 | `!settings`                                 | Displays an admin menu for enabling or disabling custom game settings.                                                 |   
 | `!mode <mode name>`                         | Changes the game mode to the mode specified. For example, for **mg_surf** you would do **!mode surf**.                 |    
-| `!map <map name> <workshop id>`             | Changes the map to the map specified. The workshop ID is *optional* and only required for maps that aren't explicitly set for a given map group. |                                                                                                                                          | `!timelimit <true\|false> <seconds>`        | Sets the time limit for the current map.                                                                               |  
+| `!map <map name> <workshop id>`             | Changes the map to the map specified. The workshop ID is optional. |                                                                                                                                         
+| `!timelimit <true\|false> <seconds>`        | Sets the time limit for the current map.                            |
 | `!setting <enable\|disable> <setting name>` | Enables or disables a custom game setting. For example, for **enable_movement_unlock.cfg** you would do **!setting movement_unlock**. |
 
 # Player Commands
@@ -35,12 +39,12 @@ Player commands are commands that standard players with no administrative rights
 | Command         | Description                                                                                                                                                                                                                                |
 | :-------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `!rtv`         | Rocks the vote!                                                                                                                                                                                                                          |
-| `!nominate <map\|mode>` | Nominates a map or game mode for the RTV vote.                                                                                                                                                                                          |
 | `!game`        | Displays a **dynamic** menu of all player commands.                                                                                                                                                                                          |
+| `!nominate` | Nominates a map or game mode for the RTV vote.                                                                                                                                                                                          |
 | `!nextmap`     | Displays the next map.                                                                                                                                                                                                                     |
 | `!nextmode`    | Displays the next mode.                                                                                                                                                                                                                    |
 | `!currentmap`  | Displays the current map.                                                                                                                                                                                                                  |
-| `!changemap`   | Displays a **dynamic** menu of all per-map votes that can be created. Depending on map mode, it shows maps for the current game mode or all modes.                                                                                         |
+| `!changemap`   | Displays a **dynamic** menu of all per-map votes that can be created.   |
 | `!timeleft`    | Displays the time left in the current map.                                                                                                                                                                                                 |
 | `!currentmode` | Displays the current game mode.                                                                                                                                                                                                            |
 | `!changemode`  | Displays a menu of all per-mode votes that can be created.                                                                                                                                                                                 |
