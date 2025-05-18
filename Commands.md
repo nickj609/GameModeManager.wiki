@@ -1,4 +1,5 @@
 # Server Commands
+The commands below can be run by the server, such as within your mode configuration files. 
 
 | Command                     | Description                                                                                                |
 | :-------------------------- | :--------------------------------------------------------------------------------------------------------- |
@@ -17,18 +18,19 @@
 | `css_rtv_start_vote <duration> <true\|false>` | Starts an RTV vote with a specified duration. The boolean determines if the map or mode changes immediately upon vote completion. |
 	
 # Admin Commands
+The below admin commands can be used by an admin with _@css/changemap_ permissions.
 
-| Command                                     | Description                                                                                                                                                                                                                          |
-| :------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `!timelimit <true\|false> optional: <seconds>` | Sets the time limit for the current map.                                                                                                                                                                                           |
-| `!maps`                                    | Displays an admin menu for changing the map. Depending on map mode, it shows maps for the current game mode or all modes.                                                                                                        |
-| `!map <map name> <workshop id>`            | Changes the map to the map specified. The workshop ID is *optional* and only required for maps that aren't explicitly set for a given map group.                                                                                   |
-| `!modes`                                   | Displays an admin menu for changing the game mode.                                                                                                                                                                                 |
-| `!mode <mode name>`                        | Changes the game mode to the mode specified. For example, for **mg_surf** you would do **!mode surf**.                                                                                                                             |
-| `!settings`                                | Displays an admin menu for enabling or disabling custom game settings.                                                                                                                                                           |
-| `!setting <enable\|disable> <setting name>` | Enables or disables a custom game setting. For example, for **enable_movement_unlock.cfg** you would do **!setting movement_unlock**.                                                                                             |
+| Command                                     | Description                                                                                                            |
+| :------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------- |
+| `!maps`                                     | Displays an admin menu for changing the map.                                                                           |
+| `!modes`                                    | Displays an admin menu for changing the game mode.                                                                     |
+| `!settings`                                 | Displays an admin menu for enabling or disabling custom game settings.                                                 |   
+| `!mode <mode name>`                         | Changes the game mode to the mode specified. For example, for **mg_surf** you would do **!mode surf**.                 |    
+| `!map <map name> <workshop id>`             | Changes the map to the map specified. The workshop ID is *optional* and only required for maps that aren't explicitly set for a given map group. |                                                                                                                                          | `!timelimit <true\|false> <seconds>`        | Sets the time limit for the current map.                                                                               |  
+| `!setting <enable\|disable> <setting name>` | Enables or disables a custom game setting. For example, for **enable_movement_unlock.cfg** you would do **!setting movement_unlock**. |
 
 # Player Commands
+Player commands are commands that standard players with no administrative rights can use. 
 
 | Command         | Description                                                                                                                                                                                                                                |
 | :-------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
