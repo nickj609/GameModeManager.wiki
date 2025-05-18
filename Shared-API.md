@@ -2,7 +2,7 @@ GameModeManager provides a shared API for other plugins to manage game modes. Ad
 
 # API Interfaces
 <details>
-<summary><b>GameModeAPI</summary>
+<summary>GameModeAPI</summary>
 
 ```csharp
 // Included libraries
@@ -46,7 +46,7 @@ public interface IGameModeApi
 </details>
 
 <details>
-<summary><b>RTVApi</summary>
+<summary>RTVApi</summary>
 
 ```csharp
 // Included libraries
@@ -105,7 +105,7 @@ public interface IRTVApi
 </details>
 
 <details>
-<summary><b>TimeLimitApi</summary>
+<summary>TimeLimitApi</summary>
 
 ```csharp
 // Declare namespace
@@ -149,9 +149,7 @@ public interface ITimeLimitApi
 </details>
 
 # Example Usage
-
-<details>
-<summary><b>Plugin.csproj</summary>
+#### Project Reference
 
 ```csproj
 <ItemGroup>
@@ -160,10 +158,8 @@ public interface ITimeLimitApi
     </Reference>
 </ItemGroup>
 ```
-</details>
 
-<details>
-<summary><b>Plugin.cs</summary>
+#### Plugin.cs
 
 ```csharp
 // Included libraries
@@ -198,4 +194,3 @@ public class Plugin : BasePlugin
   private string Message = TimeLimitApi.Get().Messaging.TimeLimitMessage();
 }
 ```
-</details>
