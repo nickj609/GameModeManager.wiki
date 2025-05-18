@@ -3,8 +3,7 @@ This plugin will display all in-game menus and messaging based on the player's p
 > [!IMPORTANT]
 > Language files can be found in `csgo/addons/counterstrikesharp/plugins/GameModeManager/lang`.
 
-<details>
-<summary>Example Lang</summary>
+# Example Lang
 	
 ```json
 {
@@ -84,5 +83,3 @@ This plugin will display all in-game menus and messaging based on the player's p
   "rtv.remaining-last-round": "at the end of this round"
 }
 ```
-
-</details>
