@@ -287,11 +287,10 @@ Yes! You can use friendly names for maps by using the following syntax:
 		"de_vertigo"		"Vertigo"
 	}
 }
-
 ```
 
 </details>
-
 <br>
+
 > Can't find an answer to your question? <br>
 > [Create a New Issue](https://github.com/nickj609/GameModeManager/issues/new/choose)
