@@ -1,3 +1,5 @@
+GameModeManager has several server-side and client-side commands available. Some commands are listed twice for brevity.
+
 > [!NOTE]
 > Some commands listed below might be disabled according to your `GameModeManager.json` settings
 >
