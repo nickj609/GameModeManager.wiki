@@ -1,103 +1,5 @@
 > [!IMPORTANT]
 > On the first load, a configuration file will be created in `csgo/addons/counterstrikesharp/configs/plugins/GameModeManager/GameModeManager.json`.
-
-# RTV Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
-| Enabled             | Enables RTV                                                                                                                               |
-| Style               | Changes vote menu type (i.e. "chat", "center" or "wasd")                                                                                  |
-| PerMap              | Clears custom RTV settings on map change                                                                                                  |
-| HideHud             | Hides the HUD (vote results)                                                                                                              |
-| HudMenu             | Enables the HUD Menu (use with chat style menu)                                                                                           | 
-| MinRounds           | Minimum number of rounds required to RTV                                                                                                  |
-| MinPlayers          | Minimum number of players required to RTV                                                                                                 |
-| VoteDuration        | Vote duration in seconds                                                                                                                  |
-| OptionsToShow       | Number of options to show in RTV list                                                                                                     |
-| VotePercentage      | Percentage of votes required for selecting the winner                                                                                     |
-| OptionsInCoolDown   | Number of options in cool down                                                                                                            |
-| EndOfMapVote        | Enables end map vote                                                                                                                      |
-| IncludeModes        | Includes modes in RTV list                                                                                                                |
-| IncludeExtend       | Includes extend map in RTV list                                                                                                           |
-| ExtendTime          | Time to extend map in minutes                                                                                                             |
-| ExtendRounds        | Rounds to extend map                                                                                                                      |
-| ModePercentage      | Percent of modes in RTV list                                                                                                              |
-| EnabledInWarmup     | Allows  RTV in warmup                                                                                                                     |
-| HideHudAfterVote    | Hides hud after vote (optional setting for HudMenu)                                                                                       |
-| NominationEnabled   | Enables nominating maps and/or modes                                                                                                      |
-| MaxNominationWinners | Max nomination winners per option type                                                                                                   |
-| ChangeImmediately     | Enables change map/mode immediately                                                                                                     |
-| TriggerKillsBeforeEnd | Kills needed to trigger end of map vote (armsrace only)                                                                                 |
-| TriggerRoundsBeforeEnd | Rounds remaining to trigger end of map vote                                                                                            |
-| TriggerSecondsBeforeEnd | Seconds remaining to trigger end of map vote                                                                                          |
-
-# Map Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Mode                | Changes the map mode. (0 = maps from current game mode, 1 = maps from all game modes.)                                                    |
-| Delay               | Map change change delay in seconds.                                                                                                       | 
-| Default             | Default map group on server start (i.e. mg_active).                                                                                       | 
-| Style               | Changes map menu type (i.e. "chat", "center" or "wasd").                                                                                  |
-
-# Vote Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
-| Enabled             | Enables voting.                                                                                                                           | 
-| Maps                | Enables map votes.                                                                                                                        | 
-| Style               | Changes vote menu type (i.e. "chat", "center" or "wasd").                                                                                 |
-| GameModes           | Enables game mode votes.                                                                                                                  |
-| GameSettings        | Enables game setting votes.                                                                                                               |
-
-# Game Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
-| Enabled             | Enables custom game settings.                                                                                                             | 
-| Folder              | Default settings folder within `/csgo/cfg/`.                                                                                              | 
-| Style               | Changes game setting menu type (i.e. "chat", "center" or "wasd").                                                                         | 
-
-# Command Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Map                 | Enables or disables the !map admin command.                                                                                               | 
-| Maps                | Enables or disables the !maps admin command.                                                                                              | 
-| Mode                | Enables or disables the !mode admin command.                                                                                              | 
-| Modes               | Enables or disables the !modes admin command.                                                                                             | 
-| TimeLeft            | Enables or disables the !timeleft command.                                                                                                |
-| TimeLimit           | Enables or disables the !timelimit admin command.                                                                                         |
-| Style               | Changes command menu type (i.e. "chat", "center" or "wasd").                                                                              | 
-
-# Warmup Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Time                | Default warmup time                                                                                                                       | 
-| PerMap              | Enables ot disables per map warmup (i.e. map configs)                                                                                     | 
-| Default             | Default warmup mode.                                                                                                                      |
-| List                | A customizable list of warmup modes for your server.                                                                                      |
-
-# Rotation Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
-| Enabled             | Enables rotations. (Cannot be enabled when RTV is enabled)                                                                                | 
-| Cycle               | Changes the rotation cycle. (0 = maps from current mode, 1 = maps from all modes, 2, maps from specific map groups)                       |
-| MapGroups           | Mapgroups to use for rotation cycle 2.                                                                                                    |
-| WhenServerEmpty     | Enables rotation on server empty.                                                                                                         | 
-| CustomTimeLimit     | Custom time limit for rotations on server empty.                                                                                          | 
-| ModeRotation        | Enables game mode rotation. (Cannot be enabled when ModeSchedule is enabled)                                                              | 
-| ModeInterval        | Changes game mode every x map rotations. (If ModeRotation is enabled)                                                                     | 
-| ModeSchedule        | Enables mode schedules. (Cannot be enabled when ModeRotations is enabled)                                                                 | 
-| Schedule            | Schedule for mode rotations (24-hr format in UTC time)                                                                                    | 
-
-# Game Mode Settings
-| Setting             | Description                                                                                                                               |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
-| Default             | Default mode on server start (i.e. deathmatch).                                                                                           | 
-| Style               | Changes setting menu type (i.e. "chat", "center" or "wasd").                                                                              |
-| MapGroupFile        | Map groups file name in `/csgo/`. The file must be in [VDF Format](https://developer.valvesoftware.com/wiki/VDF).                         | 
-| List                | A customizable list of game modes for your server with friendly names for menus.                                                          |  
-
-> [!CAUTION]
-> - All configuration files must be within `/csgo/cfg/`.
-> - Your mode config files must use `css_gamemode` to cycle the game mode for the plugin.
-
 <details>
 <summary><b>Click to see Default Values</b></summary>
 	
@@ -460,3 +362,100 @@
 }
 ```
 </details>
+
+# RTV Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
+| Enabled             | Enables RTV                                                                                                                               |
+| Style               | Changes vote menu type (i.e. "chat", "center" or "wasd")                                                                                  |
+| PerMap              | Clears custom RTV settings on map change                                                                                                  |
+| HideHud             | Hides the HUD (vote results)                                                                                                              |
+| HudMenu             | Enables the HUD Menu (use with chat style menu)                                                                                           | 
+| MinRounds           | Minimum number of rounds required to RTV                                                                                                  |
+| MinPlayers          | Minimum number of players required to RTV                                                                                                 |
+| VoteDuration        | Vote duration in seconds                                                                                                                  |
+| OptionsToShow       | Number of options to show in RTV list                                                                                                     |
+| VotePercentage      | Percentage of votes required for selecting the winner                                                                                     |
+| OptionsInCoolDown   | Number of options in cool down                                                                                                            |
+| EndOfMapVote        | Enables end map vote                                                                                                                      |
+| IncludeModes        | Includes modes in RTV list                                                                                                                |
+| IncludeExtend       | Includes extend map in RTV list                                                                                                           |
+| ExtendTime          | Time to extend map in minutes                                                                                                             |
+| ExtendRounds        | Rounds to extend map                                                                                                                      |
+| ModePercentage      | Percent of modes in RTV list                                                                                                              |
+| EnabledInWarmup     | Allows  RTV in warmup                                                                                                                     |
+| HideHudAfterVote    | Hides hud after vote (optional setting for HudMenu)                                                                                       |
+| NominationEnabled   | Enables nominating maps and/or modes                                                                                                      |
+| MaxNominationWinners | Max nomination winners per option type                                                                                                   |
+| ChangeImmediately     | Enables change map/mode immediately                                                                                                     |
+| TriggerKillsBeforeEnd | Kills needed to trigger end of map vote (armsrace only)                                                                                 |
+| TriggerRoundsBeforeEnd | Rounds remaining to trigger end of map vote                                                                                            |
+| TriggerSecondsBeforeEnd | Seconds remaining to trigger end of map vote                                                                                          |
+
+# Map Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Mode                | Changes the map mode. (0 = maps from current game mode, 1 = maps from all game modes.)                                                    |
+| Delay               | Map change change delay in seconds.                                                                                                       | 
+| Default             | Default map group on server start (i.e. mg_active).                                                                                       | 
+| Style               | Changes map menu type (i.e. "chat", "center" or "wasd").                                                                                  |
+
+# Vote Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
+| Enabled             | Enables voting.                                                                                                                           | 
+| Maps                | Enables map votes.                                                                                                                        | 
+| Style               | Changes vote menu type (i.e. "chat", "center" or "wasd").                                                                                 |
+| GameModes           | Enables game mode votes.                                                                                                                  |
+| GameSettings        | Enables game setting votes.                                                                                                               |
+
+# Game Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
+| Enabled             | Enables custom game settings.                                                                                                             | 
+| Folder              | Default settings folder within `/csgo/cfg/`.                                                                                              | 
+| Style               | Changes game setting menu type (i.e. "chat", "center" or "wasd").                                                                         | 
+
+# Command Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Map                 | Enables or disables the !map admin command.                                                                                               | 
+| Maps                | Enables or disables the !maps admin command.                                                                                              | 
+| Mode                | Enables or disables the !mode admin command.                                                                                              | 
+| Modes               | Enables or disables the !modes admin command.                                                                                             | 
+| TimeLeft            | Enables or disables the !timeleft command.                                                                                                |
+| TimeLimit           | Enables or disables the !timelimit admin command.                                                                                         |
+| Style               | Changes command menu type (i.e. "chat", "center" or "wasd").                                                                              | 
+
+# Warmup Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Time                | Default warmup time                                                                                                                       | 
+| PerMap              | Enables ot disables per map warmup (i.e. map configs)                                                                                     | 
+| Default             | Default warmup mode.                                                                                                                      |
+| List                | A customizable list of warmup modes for your server.                                                                                      |
+
+# Rotation Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
+| Enabled             | Enables rotations. (Cannot be enabled when RTV is enabled)                                                                                | 
+| Cycle               | Changes the rotation cycle. (0 = maps from current mode, 1 = maps from all modes, 2, maps from specific map groups)                       |
+| MapGroups           | Mapgroups to use for rotation cycle 2.                                                                                                    |
+| WhenServerEmpty     | Enables rotation on server empty.                                                                                                         | 
+| CustomTimeLimit     | Custom time limit for rotations on server empty.                                                                                          | 
+| ModeRotation        | Enables game mode rotation. (Cannot be enabled when ModeSchedule is enabled)                                                              | 
+| ModeInterval        | Changes game mode every x map rotations. (If ModeRotation is enabled)                                                                     | 
+| ModeSchedule        | Enables mode schedules. (Cannot be enabled when ModeRotations is enabled)                                                                 | 
+| Schedule            | Schedule for mode rotations (24-hr format in UTC time)                                                                                    | 
+
+# Game Mode Settings
+| Setting             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
+| Default             | Default mode on server start (i.e. deathmatch).                                                                                           | 
+| Style               | Changes setting menu type (i.e. "chat", "center" or "wasd").                                                                              |
+| MapGroupFile        | Map groups file name in `/csgo/`. The file must be in [VDF Format](https://developer.valvesoftware.com/wiki/VDF).                         | 
+| List                | A customizable list of game modes for your server with friendly names for menus.                                                          |  
+
+> [!CAUTION]
+> - All configuration files must be within `/csgo/cfg/`.
+> - Your mode config files must use `css_gamemode` to cycle the game mode for the plugin.
