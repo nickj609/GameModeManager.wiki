@@ -1,5 +1,8 @@
 GameModeManager provides a shared API for other plugins to manage game modes. Add a reference to GameModeManager.Shared to your project to get started!
 
+> [!IMPORTANT]
+> You must have `GameModeManager.Shared` installed to `csgo/addons/counterstrikesharp/shared/`.
+
 # API Interfaces
 <details>
 <summary>GameModeAPI</summary>
