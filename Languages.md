@@ -1,6 +1,6 @@
 This plugin will display all in-game menus and messaging based on the player's preferred language. Below is an example language configuration file you can customize to your liking. The [CS2-CustomVotes](https://github.com/imi-tat0r/CS2-CustomVotes) plugin also has additional language files you can configure. 
 
-> [!IMPORTANT]
+> [!NOTE]
 > Language files can be found in `csgo/addons/counterstrikesharp/plugins/GameModeManager/lang`.
 
 # Example Lang
