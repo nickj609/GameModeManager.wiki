@@ -1,4 +1,4 @@
-## Server Commands
+# Server Commands
 
 | Command                     | Description                                                                                                |
 | :-------------------------- | :--------------------------------------------------------------------------------------------------------- |
@@ -16,7 +16,7 @@
 | `css_rtv_seconds_before_end <seconds>` | Sets the number of seconds remaining before an end-of-map vote can be initiated.                   |
 | `css_rtv_start_vote <duration> <true\|false>` | Starts an RTV vote with a specified duration. The boolean determines if the map or mode changes immediately upon vote completion. |
 	
-## Admin Commands
+# Admin Commands
 
 | Command                                     | Description                                                                                                                                                                                                                          |
 | :------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -28,7 +28,7 @@
 | `!settings`                                | Displays an admin menu for enabling or disabling custom game settings.                                                                                                                                                           |
 | `!setting <enable\|disable> <setting name>` | Enables or disables a custom game setting. For example, for **enable_movement_unlock.cfg** you would do **!setting movement_unlock**.                                                                                             |
 
-## Player Commands
+# Player Commands
 
 | Command         | Description                                                                                                                                                                                                                                |
 | :-------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
