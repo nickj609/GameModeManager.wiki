@@ -47,7 +47,7 @@
 | GameModes           | Enables game mode votes.                                                                                                                  |
 | GameSettings        | Enables game setting votes.                                                                                                               |
 
-### Game Settings
+# Game Settings
 | Setting             | Description                                                                                                                               |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
 | Enabled             | Enables custom game settings.                                                                                                             | 
