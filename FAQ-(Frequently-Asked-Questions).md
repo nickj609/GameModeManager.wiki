@@ -1,3 +1,7 @@
+> Can't find an answer to your question? <br>
+> [Create a New Issue](https://github.com/nickj609/GameModeManager/issues/new/choose)
+<br>
+
 <details>
 <summary>How do I add custom settings?</summary>
 <br>
