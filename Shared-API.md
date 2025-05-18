@@ -149,7 +149,7 @@ public interface ITimeLimitApi
 </details>
 
 # Example Usage
-#### Project Reference
+**Project Reference**
 
 ```csproj
 <ItemGroup>
@@ -159,7 +159,7 @@ public interface ITimeLimitApi
 </ItemGroup>
 ```
 
-#### Plugin.cs
+**Plugin.cs**
 
 ```csharp
 // Included libraries
