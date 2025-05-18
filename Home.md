@@ -5,13 +5,13 @@
 To get started, make sure all of the following prerequsuites are met:
 
 - All of your mode config files are located in `/csgo/cfg/`.
+- Both [Metamode:Source](https://github.com/alliedmodders/metamod-source/) and [CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp) are installed.
 - Your `gamemodes_server.txt` or custom map group file is in [VDF Format](https://developer.valvesoftware.com/wiki/VDF) and contains a list of map groups.
-
+   
 ## Installation
-1. Install Metamod:Source and Counter Strike Sharp.
-2. Copy `addons` and `cfg` folders to `/csgo/`.
-4. Update each game mode configuration file (i.e. comp.cfg) to include `css_gamemode <mode>`.
-6. After the first run, update the configuration file `GameModeManager.json`.
+1. Extract and copy `addons` and `cfg` folders to `/csgo/`.
+2. Update each game mode configuration file (i.e. comp.cfg) to include `css_gamemode <mode>`.
+3. After the first run, update the configuration file `GameModeManager.json`.
 
 For more information regarding the configuration of this plugin, see [Configuration](https://github.com/nickj609/GameModeManager/wiki/Configuration) and [Languages](https://github.com/nickj609/GameModeManager/wiki/Languages).
 
