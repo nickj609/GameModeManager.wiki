@@ -1,5 +1,5 @@
 > [!NOTE]
-> Some commands listed below might be disabled according to your `GameModeManager.json` settings. <br>
+> Some commands listed below might be disabled according to your `GameModeManager.json` settings.
 > For more information, see [Configuration](https://github.com/nickj609/GameModeManager/wiki/Configuration).
 
 # Server Commands
