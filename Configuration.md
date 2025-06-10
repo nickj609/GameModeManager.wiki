@@ -9,7 +9,6 @@
   "Version": 10,
   "RTV": {
     "Enabled": true,
-    "Style": "wasd",
     "PerMap": false,
     "HudMenu": false,
     "MinRounds": 1,
@@ -35,19 +34,16 @@
   "Maps": {
     "Mode": 0,
     "Delay": 5,
-    "Style": "wasd",
     "Default": "de_dust2"
   },
   "Votes": {
     "Enabled": false,
     "Maps": false,
-    "Style": "wasd",
     "GameModes": false,
     "GameSettings": false
   },
   "Settings": {
     "Enabled": true,
-    "Style": "wasd",
     "Folder": "settings"
   },
   "Warmup": {
@@ -79,8 +75,7 @@
     "Mode": true,
     "Modes": true,
     "TimeLeft": true,
-    "TimeLimit": true,
-    "Style": "wasd"
+    "TimeLimit": true
   },
   "Rotation": {
     "Enabled": true,
@@ -110,7 +105,6 @@
     ]
   },
   "GameModes": {
-    "Style": "wasd",
     "Default": {
       "Name": "Casual",
       "Config": "casual.cfg",
@@ -367,10 +361,9 @@
 | Setting             | Description                                                                                                                               |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
 | Enabled             | Enables RTV                                                                                                                               |
-| Style               | Changes vote menu type (i.e. "chat", "center", "console", or "wasd")                                                                                 |
 | PerMap              | Clears custom RTV settings on map change                                                                                                  |
 | HideHud             | Hides the HUD (vote results)                                                                                                              |
-| HudMenu             | Enables the HUD Menu (use with chat style menu)                                                                                           | 
+| HudMenu             | Enables the HUD Menu                                                                                                             | 
 | MinRounds           | Minimum number of rounds required to RTV                                                                                                  |
 | MinPlayers          | Minimum number of players required to RTV                                                                                                 |
 | VoteDuration        | Vote duration in seconds                                                                                                                  |
@@ -398,14 +391,12 @@
 | Mode                | Changes the map mode. (0 = maps from current game mode, 1 = maps from all game modes.)                                                    |
 | Delay               | Map change change delay in seconds.                                                                                                       | 
 | Default             | Default map group on server start (i.e. mg_active).                                                                                       | 
-| Style               | Changes map menu type (i.e. "chat", "center", "console", or "wasd").                                                                                  |
 
 # Vote Settings
 | Setting             | Description                                                                                                                               |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
 | Enabled             | Enables voting.                                                                                                                           | 
 | Maps                | Enables map votes.                                                                                                                        | 
-| Style               | Changes vote menu type (i.e. "chat", "center", "console", or "wasd").                                                                                 |
 | GameModes           | Enables game mode votes.                                                                                                                  |
 | GameSettings        | Enables game setting votes.                                                                                                               |
 
@@ -414,7 +405,6 @@
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
 | Enabled             | Enables custom game settings.                                                                                                             | 
 | Folder              | Default settings folder within `/csgo/cfg/`.                                                                                              | 
-| Style               | Changes game setting menu type (i.e. "chat", "center", "console", or "wasd").                                                                         | 
 
 # Command Settings
 | Setting             | Description                                                                                                                               |
@@ -425,7 +415,6 @@
 | Modes               | Enables or disables the !modes admin command.                                                                                             | 
 | TimeLeft            | Enables or disables the !timeleft command.                                                                                                |
 | TimeLimit           | Enables or disables the !timelimit admin command.                                                                                         |
-| Style               | Changes command menu type (i.e. "chat", "center", "console", or "wasd").                                                                              | 
 
 # Warmup Settings
 | Setting             | Description                                                                                                                               |
@@ -452,7 +441,6 @@
 | Setting             | Description                                                                                                                               |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | 
 | Default             | Default mode on server start (i.e. deathmatch).                                                                                           | 
-| Style               | Changes setting menu type (i.e. "chat", "center", "console", or "wasd").                                                                              |
 | MapGroupFile        | Map groups file name in `/csgo/`. The file must be in [VDF Format](https://developer.valvesoftware.com/wiki/VDF).                         | 
 | List                | A customizable list of game modes for your server with friendly names for menus.                                                          |  
 
