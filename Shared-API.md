@@ -4,7 +4,7 @@ GameModeManager provides a Shared API for other plugins to manage game modes. Ad
 2. Download the latest release from the [releases](https://github.com/nickj609/GameModeManager/releases) page.
 3. Install the package using the .NET CLI, run: `dotnet add package GameModeManager.Shared`.
 
-# API Interfaces
+# Interfaces
 <details>
 <summary>GameModeApi</summary>
 
