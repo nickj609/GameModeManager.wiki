@@ -9,13 +9,6 @@ GameModeManager provides a Shared API for other plugins to manage game modes. Ad
 <summary>GameModeApi</summary>
 
 ```csharp
-// Included libraries
-using GameModeManager.Shared.Models;
-
-// Declare namespace
-namespace GameModeManager.Shared;
-
-// Define interfaces
 public interface IGameState
 {
     List<IMap> Maps { get; }
@@ -53,13 +46,6 @@ public interface IGameModeApi
 <summary>RTVApi</summary>
 
 ```csharp
-// Included libraries
-using GameModeManager.Shared.Models;
-
-// Declare namespace
-namespace GameModeManager.Shared;
-
-// Define interface
 public interface IRTVState
 {
     IMap? NextMap { get; }
@@ -112,10 +98,6 @@ public interface IRTVApi
 <summary>TimeLimitApi</summary>
 
 ```csharp
-// Declare namespace
-namespace GameModeManager.Shared;
-
-// Define interface
 public interface ITimeLimitState
 {
     int MaxWins { get; }
