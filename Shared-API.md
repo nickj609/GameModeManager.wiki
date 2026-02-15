@@ -1,4 +1,4 @@
-GameModeManager provides a shared API for other plugins to manage game modes. Add a reference to `GameModeManager.Shared` to your project using one of the methods below to get started! 
+GameModeManager provides a Shared API for other plugins to manage game modes. Add a reference to `GameModeManager.Shared` to your project using one of the methods below to get started! 
 
 1. Download the source code and build it yourself.
 2. Download the latest release from the [releases](https://github.com/nickj609/GameModeManager/releases) page.
