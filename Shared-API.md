@@ -1,8 +1,7 @@
-GameModeManager provides a shared API for other plugins to manage game modes. Add a reference to `GameModeManager.Shared` to your project in one of the following ways to get started:
+GameModeManager provides a shared API for other plugins to manage game modes. Add a reference to `GameModeManager.Shared` to your project to get started!
 
-1. Download the source code and build it yourself.
-2. Download the latest release from the [releases](https://github.com/nickj609/GameModeManager/releases) page.
-3. Install the package using the .NET CLI, run: `dotnet add package GameModeManager.Shared`.
+> [!IMPORTANT]
+> You must have `GameModeManager.Shared` installed to `csgo/addons/counterstrikesharp/shared/`.
 
 # API Interfaces
 <details>
@@ -155,11 +154,14 @@ public interface ITimeLimitApi
 # Example Usage
 **Project Reference**
 
+1. Download the source code and build it yourself.
+2. Download the latest release from the [releases](https://github.com/nickj609/GameModeManager/releases) page.
+3. Install the package using the .NET CLI, run: `dotnet add package GameModeManager.Shared`.
+
 ```csproj
 <ItemGroup>
-    <Reference Include="GameModeManager.Shared">
-      <HintPath>..\GameModeManagger.Shared\GameModeManagger.Shared.dll</HintPath>
-    </Reference>
+      <PackageReference Include="CounterStrikeSharp.API" Version="1.0.362" />
+      <PackageReference Include="GameModeManagerAPI.Shared" Version="1.0.64" />
 </ItemGroup>
 ```
 
