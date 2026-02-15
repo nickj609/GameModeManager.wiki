@@ -6,7 +6,7 @@ GameModeManager provides a Shared API for other plugins to manage game modes. Ad
 
 # API Interfaces
 <details>
-<summary>GameModeAPI</summary>
+<summary>GameModeApi</summary>
 
 ```csharp
 // Included libraries
