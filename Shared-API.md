@@ -1,24 +1,27 @@
-GameModeManager provides a Shared API for other plugins to manage game modes. Add a reference to `GameModeManager.Shared` in your project using one of the methods below to get started! 
+GameModeManager provides a Shared API for other plugins to manage game modes. Add a reference to `GameModeManager.Shared` in your project using one of the methods below to get started!
 
-1. Download the source code and build it yourself.
+1. Install the package using the .NET CLI: `dotnet add package GameModeManager.Shared`.
 2. Download the latest release from the [releases](https://github.com/nickj609/GameModeManager/releases) page.
-3. Install the package using the .NET CLI, run: `dotnet add package GameModeManager.Shared`.
+3. Download the source code and build it yourself.
+
+> [!IMPORTANT]
+> Version 2.0.0 targets .NET 10 and removes `IRTVApi` (`rtv:api`), because [GG1MapChooser](https://github.com/ssypchenko/GG1MapChooser) now handles RTV. Use its `ggmc:api` capability instead. `State.Maps`, `Modes`, `Settings` and `MapGroups` are now dictionaries. For .NET 8 plugins, stay on package version 1.0.63.
 
 # Interfaces
 <details>
-<summary>GameModeApi</summary>
+<summary>GameModeApi (capability <code>game_mode:api</code>)</summary>
 
 ```csharp
 public interface IGameState
 {
-    List<IMap> Maps { get; }
-    List<IMode> Modes { get; }
     IMap CurrentMap { get; }
     IMode WarmupMode { get; }
     IMode CurrentMode { get; }
-    List<ISetting> Settings { get; }
-    List<IMapGroup> MapGroups { get; }
     bool WarmupScheduled { get; }
+    Dictionary<string, IMap> Maps { get; }
+    Dictionary<string, IMode> Modes { get; }
+    Dictionary<string, ISetting> Settings { get; }
+    Dictionary<string, IMapGroup> MapGroups { get; }
 }
 
 public interface IGameModeControl
@@ -43,59 +46,7 @@ public interface IGameModeApi
 </details>
 
 <details>
-<summary>RTVApi</summary>
-
-```csharp
-public interface IRTVState
-{
-    IMap? NextMap { get; }
-    int Duration { get; }
-    bool Enabled { get; }
-    IMode? NextMode { get; }
-    bool EndOfMapVote { get; }
-    bool IncludeExtend { get; }
-    int KillsBeforeEnd { get; }
-    int RoundsBeforeEnd { get; }
-    bool EofVoteHappened { get; }
-    int SecondsBeforeEnd { get; }
-    bool NominationEnabled { get; }
-    bool EofVoteHappening { get; }
-    bool ChangeImmediately { get; }
-    int MaxNominationWinners { get; }
-}
-
-public interface IRTVControl
-{
-    void Enable();
-    void Disable();
-    IRTVControl SetDuration(int duration);
-    IRTVControl SetRoundsBeforeEnd(int rounds);
-    IRTVControl SetKillsBeforeEnd(int kills);
-    IRTVControl SetSecondsBeforeEnd(int seconds);
-    IRTVControl SetEndOfMapVote(bool endOfMapVote);
-    IRTVControl SetIncludeExtend(bool includeExtend);
-    IRTVControl SetChangeImmediately(bool changeImmediately);
-}
-
-public interface IRTVNomination
-{
-    bool NominationEnabled { get; }
-    int MaxNominationWinners { get; }
-    IRTVNomination SetNominationEnabled(bool nominationEnabled);
-    IRTVNomination SetMaxNominationWinners(int maxNominationWinners);
-}
-
-public interface IRTVApi 
-{
-    IRTVState State { get; }
-    IRTVControl Control { get; }
-    IRTVNomination Nomination { get; }
-}
-```
-</details>
-
-<details>
-<summary>TimeLimitApi</summary>
+<summary>TimeLimitApi (capability <code>time_limit:api</code>)</summary>
 
 ```csharp
 public interface ITimeLimitState
@@ -131,7 +82,6 @@ public interface ITimeLimitApi
     ITimeLimitMessaging Messaging { get; }
 }
 ```
-
 </details>
 
 # Example Usage
@@ -139,33 +89,37 @@ public interface ITimeLimitApi
 ```csharp
 // Included libraries
 using GameModeManager.Shared;
+using GameModeManager.Shared.Models;
+using CounterStrikeSharp.API.Core;
 using CounterStrikeSharp.API.Core.Capabilities;
 
 // Declare namespace
-namespace Plugin;
+namespace MyPlugin;
 
-public class Plugin : BasePlugin
+public class MyPlugin : BasePlugin
 {
-  public PluginCapability<IRTVApi> RTVApi { get; } = new("rtv:api");
-  public PluginCapability<IGameModeApi> GameModeApi { get; } = new("game_mode:api");
-  public PluginCapability<ITimeLimitApi> TimeLimitApi { get; } = new("time_limit:api");
+    public override string ModuleName => "MyPlugin";
+    public override string ModuleVersion => "1.0.0";
 
-  List<IMap> Maps = GameModeApi.Get().State.Maps;
-  List<IMode> Modes = GameModeApi.Get().State.Modes;
+    private readonly PluginCapability<IGameModeApi> GameModeApi = new("game_mode:api");
+    private readonly PluginCapability<ITimeLimitApi> TimeLimitApi = new("time_limit:api");
 
-  private IMap Map = Maps.FirstOrDefault(m => m.Name.Equals("de_dust2", StringComparison.OrdinalIgnoreCase));
-  private IMode Mode = Modes.FirstOrDefault().FirstOrDefault(m => m.Name.Equals("Scoutzknivez", StringComparison.OrdinalIgnoreCase));
+    // Capabilities are ready once all plugins have loaded
+    public override void OnAllPluginsLoaded(bool hotReload)
+    {
+        IGameModeApi? gameModes = GameModeApi.Get();
+        ITimeLimitApi? timeLimit = TimeLimitApi.Get();
+        if (gameModes == null || timeLimit == null)
+            return;
 
-  GameModeApi.Get().Control.ChangeMap(Map);
-  GameModeApi.Get().Control.ChangeMode(Mode);
-  
-  int Seconds = 120;
-  RTVApi.Get().Control.SetDuration(Seconds);
+        if (gameModes.State.Maps.TryGetValue("de_dust2", out IMap? map))
+            gameModes.Control.ChangeMap(map, 5);
 
-  TimeLimitApi.Get().Control.Enforce();
-  TimeLimitApi.Get().Control.CustomLimit (Seconds);
-  TimeLimitApi.Get().Control.Disable();
+        if (gameModes.State.Modes.TryGetValue("Casual", out IMode? mode))
+            gameModes.Control.ChangeMode(mode);
 
-  private string Message = TimeLimitApi.Get().Messaging.TimeLimitMessage();
+        timeLimit.Control.CustomLimit(120);
+        Logger.LogInformation(timeLimit.Messaging.TimeLeftMessage());
+    }
 }
 ```
